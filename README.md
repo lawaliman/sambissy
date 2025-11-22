@@ -1,70 +1,125 @@
-# Getting Started with Create React App
+# Sambissy Energy - Solar Power for Rural Nigeria
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, mobile-first React website for Sambissy Energy Limited, a renewable energy company powering rural homes with solar energy in Nigeria.
 
-## Available Scripts
+## 🚀 Tech Stack
 
-In the project directory, you can run:
+- **React 19** + **Vite 7** - Modern React development
+- **Bootstrap 5** - Responsive UI framework
+- **GSAP** - Advanced scroll animations
+- **Framer Motion** - Smooth page transitions
+- **React Router** - Multi-page navigation
+- **PWA Ready** - Offline support with service worker
 
-### `npm start`
+## 📦 Installation
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+# Install dependencies
+npm install
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+# Start development server
+npm run dev
 
-### `npm test`
+# Build for production
+npm run build
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+# Preview production build
+npm run preview
+```
 
-### `npm run build`
+## 🎨 Design
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Color Palette:**
+  - Sun: `#FF9500`
+  - Green: `#2D5016`
+  - Blue: `#0077BE`
+  - Sand: `#F5F5DC`
+  - Earth: `#3D2B1F`
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Fonts:** Inter (body) + Playfair Display (headings)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📁 Project Structure
 
-### `npm run eject`
+```
+sambissy-energy/
+├── public/
+│   └── assets/          # Video, images, logo
+├── src/
+│   ├── components/       # Reusable components
+│   │   ├── Header.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Problem.jsx
+│   │   ├── Solutions.jsx
+│   │   ├── Impact.jsx
+│   │   ├── CTA.jsx
+│   │   └── Footer.jsx
+│   ├── pages/           # Page components
+│   │   ├── Home.jsx
+│   │   ├── About.jsx
+│   │   ├── Services.jsx
+│   │   ├── Impact.jsx
+│   │   └── Contact.jsx
+│   ├── App.jsx          # Main app with routing
+│   ├── main.jsx         # Entry point
+│   └── index.css        # Global styles
+├── includes/
+│   └── header.php       # PHP header include
+├── process.php          # Contact form handler
+├── manifest.json        # PWA manifest
+└── sw.js                # Service worker
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🔧 Configuration
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Contact Form
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Update the email address in `process.php`:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```php
+$to = 'your@email.com'; // Change this to your email
+```
 
-## Learn More
+### Video Background
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Replace the placeholder video URL in `src/components/Hero.jsx`:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```jsx
+<source src="https://res.cloudinary.com/dxxx/video/upload/v1234567890/solar-village.mp4" type="video/mp4" />
+```
 
-### Code Splitting
+## 📱 Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- ✅ Full-screen video hero with GSAP animations
+- ✅ Sticky navbar with mobile menu
+- ✅ Smooth page transitions with Framer Motion
+- ✅ Scroll-triggered animations with GSAP
+- ✅ Responsive design (mobile-first)
+- ✅ PWA support (offline-ready)
+- ✅ Contact form with PHP backend
+- ✅ WhatsApp integration
+- ✅ SEO optimized
 
-### Analyzing the Bundle Size
+## 🌐 Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Vercel/Netlify
 
-### Making a Progressive Web App
+1. Build the project: `npm run build`
+2. Deploy the `dist` folder
+3. Configure PHP backend separately (or use serverless functions)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Traditional Hosting
 
-### Advanced Configuration
+1. Build: `npm run build`
+2. Upload `dist` folder contents to your server
+3. Ensure `process.php` is in the root directory
+4. Configure PHP mail settings on your server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 📞 Contact Information
 
-### Deployment
+- **Address:** Suite F01, Pathfield Mall, 4th Avenue, Gwarinpa, Abuja
+- **Phone:** +234 809 525 5056 | +234 816 142 3829
+- **WhatsApp:** [wa.me/2348095255056](https://wa.me/2348095255056)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📝 License
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+© 2024 Sambissy Energy Limited. All rights reserved.

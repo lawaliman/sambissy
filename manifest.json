@@ -1,0 +1,27 @@
+{
+  "name": "Sambissy Energy - Solar Power for Rural Nigeria",
+  "short_name": "Sambissy Energy",
+  "description": "Powering rural Nigeria with clean, affordable solar energy solutions",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F5DC",
+  "theme_color": "#FF9500",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/vite.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "utilities"],
+  "lang": "en"
+}
+
